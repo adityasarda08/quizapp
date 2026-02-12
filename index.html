@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- LOGIN -->
+    <div id="loginContainer">
+      <h2>Sign In</h2>
+      <input type="text" id="usernameInput" placeholder="Enter Username" />
+      <button id="loginBtn">Start</button>
+    </div>
+
+    <!-- HOME PAGE -->
+    <div id="homePage" style="display: none">
+      <div class="home-header">
+        <h2>Select Subject</h2>
+        <button id="logoutBtn">Logout</button>
+      </div>
+
+      <div class="home-content">
+        <!-- SUBJECTS -->
+        <div id="subjects" class="subjects-box">
+          <div class="section" data-section="0">General Knowledge</div>
+          <div class="section" data-section="1">History</div>
+          <div class="section" data-section="2">Science</div>
+          <div class="section" data-section="3">Mathematics</div>
+        </div>
+
+        <!-- LEADERBOARD -->
+        <div id="leaderboard" class="leaderboard-box">
+          <h3>🏆 Top 5 Players</h3>
+          <ul id="leaderboardList"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUIZ PAGE -->
+    <div id="questions" style="display: none">
+      <div style="display: flex; justify-content: space-between">
+        <button id="homeBtn">Home</button>
+        <div id="timer"></div>
+      </div>
+
+      <div id="score"></div>
+      <div id="question"></div>
+      <div id="answers"></div>
+      <div id="feedback"></div>
+      <button id="nextbutton">Next</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

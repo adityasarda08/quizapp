@@ -1,0 +1,426 @@
+/* Reset
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#subjects, 
+#questions {
+    display: none;
+    background: white;
+    width: 400px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#questions {
+    display: none;
+    flex-direction: column;
+}
+
+.section {
+    background: #f4f4f4;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-weight: 600;
+}
+
+.section:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-3px);
+}
+
+#question {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#answers button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #e0e0e0;
+    transition: 0.3s;
+}
+
+#answers button:hover {
+    background: #667eea;
+    color: white;
+}
+
+#nextbutton {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #764ba2;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#nextbutton:hover {
+    background: #5a3a91;
+}
+
+#feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 16px;
+    min-height: 24px;
+}
+
+.correct-text {
+    color: green;
+}
+
+.wrong-text {
+    color: red;
+}
+#loginContainer {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+#loginContainer input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+#loginContainer button {
+    padding: 8px 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#leaderboard {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#leaderboard h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#leaderboardList {
+    list-style: none;
+    padding: 0;
+}
+
+#leaderboardList li {
+    padding: 6px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+} */
+
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= BODY ================= */
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ================= COMMON CARD STYLE ================= */
+
+#loginContainer,
+#homePage,
+#questions {
+    background: white;
+    width: 900px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= LOGIN PAGE ================= */
+
+#loginContainer {
+    width: 350px;
+    text-align: center;
+}
+
+#loginContainer h2 {
+    margin-bottom: 20px;
+}
+
+#loginContainer input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#loginContainer button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginContainer button:hover {
+    background: #5563d6;
+}
+
+/* ================= HOME PAGE ================= */
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.home-header h2 {
+    font-size: 22px;
+}
+
+.home-header button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #ff4d4d;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-header button:hover {
+    background: #e60000;
+}
+
+.home-content {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* ================= SUBJECTS ================= */
+
+.subjects-box {
+    width: 350px;
+}
+
+.section {
+    background: #f4f4f4;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.section:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ================= LEADERBOARD ================= */
+
+.leaderboard-box {
+    flex: 1;
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.leaderboard-box h3 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#leaderboardList {
+    list-style: none;
+}
+
+#leaderboardList li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* ================= QUIZ PAGE ================= */
+
+#questions {
+    display: none;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#homeBtn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#homeBtn:hover {
+    background: black;
+}
+
+#timer {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#score {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* ================= QUESTION ================= */
+
+#question {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ================= ANSWERS ================= */
+
+#answers button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #e0e0e0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#answers button:hover {
+    background: #667eea;
+    color: white;
+}
+
+/* ================= FEEDBACK ================= */
+
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+.correct-text {
+    color: green;
+}
+
+.wrong-text {
+    color: red;
+}
+
+/* ================= NEXT BUTTON ================= */
+
+#nextbutton {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #764ba2;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#nextbutton:hover {
+    background: #5a3a91;
+}
+
+/* ================= RESULT SCREEN ================= */
+
+#questions h2 {
+    margin-bottom: 15px;
+}
+
+#questions p {
+    margin-bottom: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    #homePage {
+        width: 100%;
+    }
+
+    .home-content {
+        flex-direction: column;
+    }
+
+    .subjects-box {
+        width: 100%;
+    }
+
+    .leaderboard-box {
+        width: 100%;
+    }
+}
+

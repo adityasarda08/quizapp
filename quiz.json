@@ -1,0 +1,224 @@
+{
+  "subjects": [
+    {
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "question": "What is the capital of India?",
+          "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"],
+          "answer": 1
+        },
+        {
+          "question": "Who is known as the Father of the Nation in India?",
+          "options": ["Jawaharlal Nehru", "Subhash Chandra Bose", "Mahatma Gandhi", "Bhagat Singh"],
+          "answer": 2
+        },
+        {
+          "question": "Which planet is known as the Red Planet?",
+          "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+          "answer": 1
+        },
+        {
+          "question": "Which is the largest ocean?",
+          "options": ["Indian Ocean", "Pacific Ocean", "Atlantic Ocean", "Arctic Ocean"],
+          "answer": 1
+        },
+        {
+          "question": "How many continents are there?",
+          "options": ["5", "6", "7", "8"],
+          "answer": 2
+        },
+        {
+          "question": "Which country is home to the Taj Mahal?",
+          "options": ["India", "Pakistan", "Nepal", "Bangladesh"],
+          "answer": 0
+        },
+        {
+          "question": "What is the national animal of India?",
+          "options": ["Lion", "Elephant", "Tiger", "Leopard"],
+          "answer": 2
+        },
+        {
+          "question": "Who wrote the National Anthem of India?",
+          "options": ["Rabindranath Tagore", "Bankim Chandra", "Sarojini Naidu", "Premchand"],
+          "answer": 0
+        },
+        {
+          "question": "Which is the smallest continent?",
+          "options": ["Asia", "Europe", "Australia", "Antarctica"],
+          "answer": 2
+        },
+        {
+          "question": "Which gas do plants absorb?",
+          "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "questions": [
+        {
+          "question": "Who was the first Prime Minister of India?",
+          "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Indira Gandhi", "Rajendra Prasad"],
+          "answer": 1
+        },
+        {
+          "question": "In which year did India gain independence?",
+          "options": ["1945", "1946", "1947", "1950"],
+          "answer": 2
+        },
+        {
+          "question": "Who built the Red Fort?",
+          "options": ["Akbar", "Shah Jahan", "Aurangzeb", "Babur"],
+          "answer": 1
+        },
+        {
+          "question": "The Revolt of 1857 is also known as?",
+          "options": ["First War of Independence", "Quit India Movement", "Non-Cooperation Movement", "Dandi March"],
+          "answer": 0
+        },
+        {
+          "question": "Who discovered America?",
+          "options": ["Vasco da Gama", "Columbus", "Magellan", "Cook"],
+          "answer": 1
+        },
+        {
+          "question": "Who was the last Mughal emperor?",
+          "options": ["Akbar", "Bahadur Shah Zafar", "Shah Jahan", "Humayun"],
+          "answer": 1
+        },
+        {
+          "question": "Where was Mahatma Gandhi born?",
+          "options": ["Delhi", "Porbandar", "Mumbai", "Ahmedabad"],
+          "answer": 1
+        },
+        {
+          "question": "Who started the Quit India Movement?",
+          "options": ["Nehru", "Gandhi", "Subhash Bose", "Tilak"],
+          "answer": 1
+        },
+        {
+          "question": "In which year was the Constitution of India adopted?",
+          "options": ["1947", "1948", "1949", "1950"],
+          "answer": 2
+        },
+        {
+          "question": "Who was the first President of India?",
+          "options": ["Rajendra Prasad", "Nehru", "Gandhi", "Sardar Patel"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "questions": [
+        {
+          "question": "What is H2O commonly known as?",
+          "options": ["Salt", "Water", "Oxygen", "Hydrogen"],
+          "answer": 1
+        },
+        {
+          "question": "What force keeps us on the ground?",
+          "options": ["Magnetism", "Gravity", "Friction", "Electricity"],
+          "answer": 1
+        },
+        {
+          "question": "Which organ pumps blood?",
+          "options": ["Brain", "Lungs", "Heart", "Kidney"],
+          "answer": 2
+        },
+        {
+          "question": "The Sun is a?",
+          "options": ["Planet", "Star", "Asteroid", "Moon"],
+          "answer": 1
+        },
+        {
+          "question": "Which gas do humans breathe in?",
+          "options": ["Carbon Dioxide", "Oxygen", "Nitrogen", "Helium"],
+          "answer": 1
+        },
+        {
+          "question": "Speed of light is approximately?",
+          "options": ["300,000 km/s", "150,000 km/s", "1,000 km/s", "30,000 km/s"],
+          "answer": 0
+        },
+        {
+          "question": "Which vitamin do we get from sunlight?",
+          "options": ["A", "B", "C", "D"],
+          "answer": 3
+        },
+        {
+          "question": "Plants make food by?",
+          "options": ["Respiration", "Photosynthesis", "Digestion", "Fermentation"],
+          "answer": 1
+        },
+        {
+          "question": "Which part of the cell contains DNA?",
+          "options": ["Nucleus", "Ribosome", "Cytoplasm", "Membrane"],
+          "answer": 0
+        },
+        {
+          "question": "Which is the hardest natural substance?",
+          "options": ["Gold", "Iron", "Diamond", "Silver"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "questions": [
+        {
+          "question": "What is 5 + 7?",
+          "options": ["10", "11", "12", "13"],
+          "answer": 2
+        },
+        {
+          "question": "What is 9 × 6?",
+          "options": ["54", "56", "49", "60"],
+          "answer": 0
+        },
+        {
+          "question": "Square root of 64?",
+          "options": ["6", "7", "8", "9"],
+          "answer": 2
+        },
+        {
+          "question": "What is 15 ÷ 3?",
+          "options": ["3", "4", "5", "6"],
+          "answer": 2
+        },
+        {
+          "question": "What is 12²?",
+          "options": ["124", "144", "132", "142"],
+          "answer": 1
+        },
+        {
+          "question": "Value of π (approx)?",
+          "options": ["2.14", "3.14", "4.13", "3.41"],
+          "answer": 1
+        },
+        {
+          "question": "What is 100 - 45?",
+          "options": ["55", "45", "65", "50"],
+          "answer": 0
+        },
+        {
+          "question": "What is 7 × 8?",
+          "options": ["54", "56", "58", "64"],
+          "answer": 1
+        },
+        {
+          "question": "Half of 90?",
+          "options": ["40", "45", "50", "35"],
+          "answer": 1
+        },
+        {
+          "question": "What is 25 + 25?",
+          "options": ["45", "50", "55", "60"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
